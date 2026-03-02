@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Design</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Background Elements -->
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <header class="hero">
+        <h1 class="hero-title"><span style="color: #9b51e0;">PRO</span> <span style="color: #00d2ff;">DESIGN</span></h1>
+        <h2 class="hero-headline">Design that <span class="gradient-text">Captivates</span>.<br>Websites that <span
+                class="gradient-text">Perform</span>.<br>Marketing that <span class="gradient-text">Converts</span>.
+        </h2>
+    </header>
+
+    <main class="content-wrapper">
+        <section class="skills-container" id="skills">
+
+            <!-- Web Developer Card -->
+            <article class="skill-card compact-card" data-skill="web">
+                <div class="card-content-wrapper">
+                    <h2 class="card-title">Web Developer</h2>
+                    <div class="card-details">
+                        <p>Building high-performance, scalable web apps.</p>
+                        <ul class="skill-tags">
+                            <li>React & Vue</li>
+                            <li>Node.js</li>
+                            <li>APIs</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Graphic Designer Card -->
+            <article class="skill-card compact-card" data-skill="graphic">
+                <div class="card-content-wrapper">
+                    <h2 class="card-title">Graphic Designer</h2>
+                    <div class="card-details">
+                        <p>Crafting stunning designs and visual identities.</p>
+                        <ul class="skill-tags">
+                            <li>Branding</li>
+                            <li>UI/UX</li>
+                            <li>Illustrations</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Meta Marketer Card -->
+            <article class="skill-card compact-card" data-skill="meta">
+                <div class="card-content-wrapper">
+                    <h2 class="card-title">Meta Marketer</h2>
+                    <div class="card-details">
+                        <p>Driving ROI via data-driven ad campaigns.</p>
+                        <ul class="skill-tags">
+                            <li>Facebook Ads</li>
+                            <li>Analytics</li>
+                            <li>Lead Gen</li>
+                        </ul>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Hidden Data Storage for Modal Content -->
+    <div id="data-web" class="hidden-data">
+        <h3>Web Development Journey</h3>
+        <p>Expertise in full-stack web development, specializing in building dynamic, high-performance applications that
+            scale.</p>
+
+        <h4>Recent Projects Showcase</h4>
+        <div class="modal-grid">
+            <div class="grid-card">
+                <img src="ecommerce_mockup.png" alt="E-Commerce Website" class="portfolio-img">
+                <h5>E-Commerce Platform</h5>
+                <p>Built a custom React and Node.js storefront serving 10M+ users with real-time inventory management.
+                </p>
+                <div class="sub-tags"><span>React</span><span>Node.js</span><span>MongoDB</span></div>
+            </div>
+            <div class="grid-card">
+                <img src="saas_mockup.png" alt="SaaS Dashboard" class="portfolio-img">
+                <h5>SaaS Dashboard</h5>
+                <p>Developed a complex analytics dashboard using Vue.js and Python for a B2B enterprise client.</p>
+                <div class="sub-tags"><span>Vue 3</span><span>Python</span><span>PostgreSQL</span></div>
+            </div>
+        </div>
+
+        <h4>Core Technologies</h4>
+        <ul class="tech-list">
+            <li>Frontend: React, Vue, HTML5, CSS3, Tailwind</li>
+            <li>Backend: Node.js, Express, Python Django</li>
+            <li>Databases: MongoDB, PostgreSQL, Redis</li>
+            <li>Tools: Git, Docker, AWS, Webpack</li>
+        </ul>
+    </div>
+
+    <div id="data-graphic" class="hidden-data">
+        <h3>Graphic Design Portfolio</h3>
+        <p>Creating visual concepts that inspire, inform, and captivate consumers. Translating brand identity into
+            stunning visual narratives.</p>
+
+        <h4>Design Services</h4>
+        <div class="modal-grid">
+            <div class="grid-card">
+                <img src="logo.png" alt="Logo Design" class="portfolio-img">
+                <h5>Brand Identity & Logos</h5>
+                <p>Crafting timeless logos and complete branding kits that define a company's essence in the market.</p>
+                <div class="sub-tags"><span>Illustrator</span><span>VectorArt</span></div>
+            </div>
+            <div class="grid-card">
+                <img src="flyer.png" alt="Flyer Design" class="portfolio-img">
+                <h5>Marketing Materials</h5>
+                <p>Designing high-conversion flyers, brochures, and digital banners tailored for specific campaigns.</p>
+                <div class="sub-tags"><span>Photoshop</span><span>InDesign</span></div>
+            </div>
+        </div>
+
+        <h4>Design Philosophy</h4>
+        <ul class="tech-list">
+            <li>Typography-focused layouts</li>
+            <li>Color psychology integration</li>
+            <li>Minimalist yet impactful vector art</li>
+            <li>Responsive UI/UX prototyping (Figma/Adobe XD)</li>
+        </ul>
+    </div>
+
+    <div id="data-meta" class="hidden-data">
+        <h3>Meta Marketing Success</h3>
+        <p>Leveraging data analytics and creative ad strategies to maximize ROI across the entire Meta ecosystem
+            (Facebook, Instagram, WhatsApp).</p>
+
+        <h4>Campaign Highlights</h4>
+        <div class="modal-grid">
+            <div class="grid-card">
+                <img src="fb_ad_results.png" alt="Facebook Ad Results" class="portfolio-img">
+                <h5>Lead Generation Drive</h5>
+                <p>Achieved a 300% increase in qualified B2B leads while reducing Cost-Per-Acquisition by 45% in 3
+                    months.</p>
+                <div class="sub-tags"><span>Lookalike Audiences</span><span>A/B Testing</span></div>
+            </div>
+            <div class="grid-card">
+                <img src="video_ad_mockup.png" alt="Video Ad Example" class="portfolio-img">
+                <h5>E-commerce Scaling & Videos</h5>
+                <p>Scaled an apparel brand using highly engaging short-form video ads and dynamic product catalogs.</p>
+                <div class="sub-tags"><span>Video Ads</span><span>Retargeting</span></div>
+            </div>
+        </div>
+
+        <h4>Marketing Toolkit</h4>
+        <ul class="tech-list">
+            <li>Meta Business Manager & Ads Manager Expert</li>
+            <li>Advanced Pixel setup and Conversion API</li>
+            <li>Custom Audience Segmentation</li>
+            <li>Data Studio & Analytics Reporting</li>
+        </ul>
+    </div>
+
+    <!-- The Modal -->
+    <div id="skill-modal" class="modal-overlay">
+        <div class="modal-content">
+            <button class="close-btn" id="close-modal">&times;</button>
+            <div class="modal-header">
+                <h2 id="modal-title" class="gradient-text">Skill Details</h2>
+            </div>
+            <div id="modal-body" class="modal-body">
+                <!-- Content gets injected here by JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
